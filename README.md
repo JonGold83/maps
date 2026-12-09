@@ -16,3 +16,6 @@ Struktura (XYZ, Web Mercator):
 | `skola-2025-05-24` | Stavba školy Klecany, 24. 5. 2025 | WebODM projekt 5 (SKOLA 01), GSD 1,5 cm; výšky 225,7–263,8 m (bez RTK) |
 | `skola-2025-05-31` | Stavba školy Klecany, 31. 5. 2025 | WebODM projekt 5 (SKOLA 02), GSD 1,5 cm; výšky 199,2–241,9 m (bez RTK) |
 | `skola-2025-06-07` | Stavba školy Klecany, 7. 6. 2025 | WebODM projekt 5 (SKOLA 03), GSD 1,4 cm; výšky 250,3–273,6 m (bez RTK) |
+| `skola-2025-06-14` | Stavba školy Klecany, 14. 6. 2025 | WebODM projekt 5 (SKOLA 04), GSD 1,4 cm; výšky 198,1–232,1 m (bez RTK) |
+| `skola-2025-07-05` | Stavba školy Klecany, 5. 7. 2025 | WebODM projekt 5 (SKOLA 05), GSD 1,5 cm; výšky 254,8–294,9 m (bez RTK) |
+| `skola-2025-08-10` | Stavba školy Klecany, 10. 8. 2025 | WebODM projekt 5 (SKOLA 06), GSD 1,5 cm; výšky 156,2–185,2 m (bez RTK) |
