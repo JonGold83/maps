@@ -11,3 +11,4 @@ Struktura (XYZ, Web Mercator):
 | Složka | Lokalita | Zdroj |
 |---|---|---|
 | `domy-2026-11-07` | Domy nad Vltavským údolím, 7. 11. 2026 | WebODM, šikmé snímky, GSD 1 cm (ortofoto do z22, DSM do z21, výšky z15–20, 302,8–331,7 m) |
+| `domy-2026-07-21` | Domy nad Vltavským údolím, 21. 7. 2026 | WebODM (projekt 3, 81 fotek), GSD 1,8 cm; ortofoto do z22, DSM do z21, výšky z15–20 |
