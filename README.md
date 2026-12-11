@@ -10,7 +10,7 @@ Struktura (XYZ, Web Mercator):
 
 | Složka | Lokalita | Zdroj |
 |---|---|---|
-| `domy-2026-11-07` | Domy nad Vltavským údolím, 7. 11. 2026 | WebODM, šikmé snímky, GSD 1 cm (ortofoto do z22, DSM do z21, výšky z15–20, 302,8–331,7 m) |
+| `domy-2026-11-07` | Domy nad Vltavským údolím, 7. 11. 2026 | WebODM, šikmé snímky, GSD 1 cm (ortofoto do z23, DSM do z21, výšky z15–20, 302,8–331,7 m) |
 | `domy-2026-07-21` | Domy nad Vltavským údolím, 21. 7. 2026 | WebODM (projekt 3, 81 fotek), GSD 1,8 cm; ortofoto do z22, DSM do z21, výšky z15–20 |
 | `klecany-2025-08-10` | Stavba Klecany (domy), 10. 8. 2025 | WebODM projekt 4 (Air 2S, 216 fotek), GSD 1,2 cm; výšky 153,9–175,9 m (bez RTK) |
 | `skola-2025-05-24` | Stavba školy Klecany, 24. 5. 2025 | WebODM projekt 5 (SKOLA 01), GSD 1,5 cm; výšky 225,7–263,8 m (bez RTK) |
