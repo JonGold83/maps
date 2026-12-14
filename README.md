@@ -21,3 +21,5 @@ Struktura (XYZ, Web Mercator):
 | `skola-2025-08-10` | Stavba školy Klecany, 10. 8. 2025 | WebODM projekt 5 (SKOLA 06), GSD 1,5 cm; výšky 156,2–185,2 m (bez RTK) |
 | `skola-2026-08-29` | Stavba školy Klecany, 29. 8. 2026 | WebODM projekt 5 (SKOLA 10, M3E bez RTK); výšky 320,8–346,1 m |
 | `skola-2026-10-17` | Stavba školy Klecany, 17. 10. 2026 | WebODM projekt 5 (SKOLA 11, M3E RTK fix) – reference zarovnání školy; výšky 317,9–344,3 m |
+
+14. 12. 2026: verze školy bez RTK (skola 2025-05-24 … 2026-08-29) a klecany-2025-08-10 nahrazeny narovnanými dlaždicemi (společné vyrovnání na RTK let, ±5–10 cm); posun (shift) v maps.js už nemají.
